@@ -98,3 +98,35 @@ h1{font-size:clamp(52px,6.3vw,84px);max-width:800px}.accent-text{color:var(--gre
 @media(max-width:920px){.assessment{grid-template-columns:180px 1fr}.assessment-demo{border-right:0;border-bottom:1px solid var(--line)}}
 @media(max-width:920px){.stack-grid{grid-template-columns:1fr 1fr}.stack-card:nth-child(2n){border-right:0}.stack-card:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:650px){.assessment{display:block}.assessment-demo{min-height:285px}.project-demo{inset:58px 12px 12px;width:calc(100% - 24px);height:calc(100% - 70px)}}
+
+/* Habilidades agrupadas, con fichas compactas por tecnología */
+.skills-groups{border:1px solid var(--line);border-radius:10px;background:#0a0a0b;overflow:hidden}
+.skill-group{padding:25px 28px 28px;border-bottom:1px solid var(--line)}
+.skill-group:last-child{border-bottom:0}
+.skill-group-title{margin:0 0 15px;color:#77777d;font:9px monospace;text-transform:uppercase;letter-spacing:1.2px}
+.skill-items{display:flex;flex-wrap:wrap;gap:9px}
+.skill-item{width:88px;min-height:82px;padding:10px 6px 8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:7px;border:1px solid #303035;border-radius:9px;background:#101012;color:#8e8e94;font-size:9px;text-align:center;transition:border-color .2s,transform .2s,background .2s}
+.skill-item:hover{border-color:var(--green);background:#151816;transform:translateY(-2px)}
+.skill-item img{width:34px;height:34px;object-fit:contain}
+.skill-item span{line-height:1.15}
+.skill-letter b{height:34px;display:grid;place-items:center;color:var(--green);font:700 15px "Space Grotesk";letter-spacing:-1px}
+.skill-letter span{color:#8e8e94}
+.rut-gallery{position:absolute;inset:58px 18px 18px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);gap:7px;z-index:2}
+.rut-gallery a{display:block;min-width:0;overflow:hidden;border:1px solid #293029;border-radius:6px;background:#080908;transition:border-color .2s,transform .2s}
+.rut-gallery a:hover{border-color:var(--green);transform:translateY(-2px)}
+.rut-gallery img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.icon-fallback:before{content:"AI";width:34px;height:34px;display:grid;place-items:center;color:var(--green);font:700 14px "Space Grotesk"}
+.powerbi-item.icon-fallback:before{content:"PBI";font-size:12px;color:#f2c811}
+.project-carousel{position:absolute;inset:58px 18px 18px;display:grid;grid-template-columns:30px minmax(0,1fr) 30px;grid-template-rows:minmax(0,1fr) 16px;gap:8px;align-items:center;z-index:2}
+.carousel-viewport{grid-column:1/-1;min-width:0;height:100%;overflow:hidden;border:1px solid #293029;border-radius:8px;background:#080908;box-shadow:0 18px 35px #0008}
+.carousel-track{display:flex;height:100%;transition:transform .35s ease}
+.carousel-slide{display:flex;flex:0 0 100%;align-items:center;justify-content:center;min-width:0;height:100%;overflow:hidden}
+.carousel-slide img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#080908}
+.carousel-btn{width:30px;height:30px;display:grid;place-items:center;border:1px solid #45494a;border-radius:50%;background:#0d100e;color:#d7d7d2;font-size:25px;line-height:1;cursor:pointer;z-index:3;transition:background .2s,border-color .2s,color .2s}
+.carousel-btn:hover{background:var(--green);border-color:var(--green);color:#10120e}
+.carousel-prev{grid-column:1;grid-row:1}.carousel-next{grid-column:3;grid-row:1}
+.carousel-dots{grid-column:1/-1;grid-row:2;display:flex;justify-content:center;gap:5px}
+.carousel-dot{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:#4b5049;cursor:pointer;transition:width .2s,background .2s}
+.carousel-dot.active{width:18px;border-radius:5px;background:var(--green)}
+@media(max-width:650px){.skill-group{padding:22px 16px}.skill-item{width:78px;min-height:76px}.skill-item img{width:30px;height:30px}}
+@media(max-width:650px){.project-carousel{inset:58px 12px 12px;grid-template-columns:26px minmax(0,1fr) 26px;gap:5px}.carousel-btn{width:26px;height:26px;font-size:21px}.carousel-viewport{border-radius:6px}}

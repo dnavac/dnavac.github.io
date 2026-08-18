@@ -193,10 +193,23 @@
         <article class="project-card reveal tilt" data-tilt="3">
           <div class="project-visual rut">
             <div class="visual-header"><span>04 / DOCUMENT AI</span></div>
-            <div class="rut-preview">
-              <div class="doc-card"><b>RUT.pdf</b><i></i><i></i><i></i></div>
-              <div class="flow-arrow">→</div>
-              <div class="json-card"><span>{</span><b>"nit"</b>: "...",<br><b>"razon_social"</b>: "...",<br><b>"validado"</b>: true<span>}</span></div>
+            <div class="project-carousel" data-carousel aria-label="Carrusel del bot de extracción de RUT y facturación por WhatsApp">
+              <button class="carousel-btn carousel-prev" type="button" aria-label="Imagen anterior">‹</button>
+              <div class="carousel-viewport">
+                <div class="carousel-track">
+                  <a class="carousel-slide" href="assets/images/rut-bot/08-workflow-rut.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/08-workflow-rut.png" alt="Workflow de extracción del RUT"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/09-workflow-facturacion.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/09-workflow-facturacion.png" alt="Workflow de facturación electrónica"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/01-menu-whatsapp.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/01-menu-whatsapp.png" alt="Menú inicial del bot por WhatsApp"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/02-perfil-whatsapp.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/02-perfil-whatsapp.png" alt="Actualización del perfil por WhatsApp"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/03-extraccion-rut.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/03-extraccion-rut.png" alt="Extracción de datos del RUT"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/04-datos-rut.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/04-datos-rut.png" alt="Datos extraídos del RUT"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/05-cliente-guardado.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/05-cliente-guardado.png" alt="Cliente guardado correctamente"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/06-factura-emision.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/06-factura-emision.png" alt="Emisión de factura electrónica"></a>
+                  <a class="carousel-slide" href="assets/images/rut-bot/07-factura-pdf.png" target="_blank" rel="noreferrer"><img src="assets/images/rut-bot/07-factura-pdf.png" alt="Factura PDF generada por el bot"></a>
+                </div>
+              </div>
+              <button class="carousel-btn carousel-next" type="button" aria-label="Siguiente imagen">›</button>
+              <div class="carousel-dots" aria-label="Seleccionar imagen"></div>
             </div>
           </div>
           <div class="project-content">
@@ -325,12 +338,71 @@
             <h2>Las herramientas detrás<br><span class="accent-text">de lo que construyo.</span></h2>
           </div>
         </div>
-        <div class="stack-grid">
-          <div class="stack-card reveal"><span>01</span><h3>Backend</h3><p>PHP · Symfony · Laravel · Python · FastAPI · APIs REST</p></div>
-          <div class="stack-card reveal"><span>02</span><h3>Datos</h3><p>PostgreSQL · SQL Server · MongoDB · Supabase · Pandas</p></div>
-          <div class="stack-card reveal"><span>03</span><h3>Automatización</h3><p>n8n · ETL · integraciones API · workflows · Docker</p></div>
-          <div class="stack-card reveal"><span>04</span><h3>IA</h3><p>LLMs · RAG · Gemini · LangChain · LangGraph · ChromaDB</p></div>
-          <div class="stack-card reveal frontend-stack"><span>05</span><h3>Frontend</h3><div class="tech-list"><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Logo de JavaScript">JavaScript</span><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="Logo de React">React</span><span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Logo de Laravel">Laravel Blade</span></div></div>
+        <div class="skills-groups">
+          <div class="skill-group reveal">
+            <p class="skill-group-title">Lenguajes</p>
+            <div class="skill-items">
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript"><span>JavaScript</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"><span>Python</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5"><span>HTML5</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"><span>CSS3</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <p class="skill-group-title">Frameworks y librerías</p>
+            <div class="skill-items">
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel"><span>Laravel / Blade</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"><span>React</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js"><span>Next.js</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js"><span>Node.js</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/symfony/symfony-original.svg" alt="Symfony"><span>Symfony</span></div>
+              <div class="skill-item skill-letter"><b>F</b><span>Flask</span></div>
+              <div class="skill-item skill-letter"><b>FA</b><span>FastAPI</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/n8n/EA4B71" alt="n8n"><span>n8n</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain"><span>LangChain</span></div>
+              <div class="skill-item skill-letter"><b>LG</b><span>LangGraph</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <p class="skill-group-title">Bases de datos · relacionales</p>
+            <div class="skill-items">
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"><span>PostgreSQL</span></div>
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server"><span>SQL Server</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <p class="skill-group-title">Bases de datos · no relacionales</p>
+            <div class="skill-items">
+              <div class="skill-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB"><span>MongoDB</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" alt="Supabase"><span>Supabase</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <p class="skill-group-title">IA</p>
+            <div class="skill-items">
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/anthropic/191919" alt="Claude"><span>Claude</span></div>
+              <div class="skill-item openai-item"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openai.svg" alt="OpenAI" onerror="this.style.display='none';this.parentElement.classList.add('icon-fallback')"><span>OpenAI</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini"><span>Gemini</span></div>
+              <div class="skill-item skill-letter"><b>R</b><span>RAG</span></div>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <p class="skill-group-title">Herramientas y APIs</p>
+            <div class="skill-items">
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/git/F05032" alt="Git"><span>Git</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub"><span>GitHub</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/swagger/85EA2D" alt="Swagger"><span>Swagger</span></div>
+              <div class="skill-item"><img src="https://cdn.simpleicons.org/postman/FF6C37" alt="Postman"><span>Postman</span></div>
+              <div class="skill-item powerbi-item"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/powerbi.svg" alt="Power BI" onerror="this.style.display='none';this.parentElement.classList.add('icon-fallback')"><span>Power BI</span></div>
+              <div class="skill-item skill-letter"><b>API</b><span>APIs</span></div>
+              <div class="skill-item skill-letter"><b>{ }</b><span>JSON</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
